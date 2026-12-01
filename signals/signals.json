@@ -2687,5 +2687,16 @@
     "tp_pct": 20.0,
     "sl_pct": 10.0,
     "check_date": "2026-12-14"
+  },
+  {
+    "ticker": "SMMT",
+    "signal_date": "2026-12-01",
+    "entry_price": 20.41,
+    "source": "EMA200",
+    "tp_pct": 10.0,
+    "sl_pct": 5.0,
+    "check_date": "2026-12-15",
+    "rel_vol": 8.99,
+    "pct_above_ema": 26.13
   }
 ]
