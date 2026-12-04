@@ -1,25 +1,5 @@
 [
   {
-    "ticker": "SQQQ",
-    "signal_date": "2026-11-20",
-    "entry_price": 49.42,
-    "source": "EMA200",
-    "tp_pct": 10.0,
-    "sl_pct": 5.0,
-    "check_date": "2026-12-04",
-    "rel_vol": 1.52,
-    "pct_above_ema": 1.29
-  },
-  {
-    "ticker": "GAP",
-    "signal_date": "2026-11-20",
-    "entry_price": 21.135,
-    "source": "WSB",
-    "tp_pct": 20.0,
-    "sl_pct": 10.0,
-    "check_date": "2026-12-04"
-  },
-  {
     "ticker": "VXX",
     "signal_date": "2026-11-21",
     "entry_price": 27.31,
@@ -147,6 +127,44 @@
     "tp_pct": 20.0,
     "sl_pct": 10.0,
     "check_date": "2026-12-16"
+  },
+  {
+    "ticker": "COIN",
+    "signal_date": "2026-12-03",
+    "entry_price": 108.1,
+    "source": "WSB",
+    "tp_pct": 20.0,
+    "sl_pct": 10.0,
+    "check_date": "2026-12-17"
+  },
+  {
+    "ticker": "QBTS",
+    "signal_date": "2026-12-04",
+    "entry_price": 10.64,
+    "source": "WSB",
+    "tp_pct": 20.0,
+    "sl_pct": 10.0,
+    "check_date": "2026-12-18"
+  },
+  {
+    "ticker": "SQQQ",
+    "signal_date": "2026-11-20",
+    "entry_price": 49.42,
+    "source": "EMA200",
+    "tp_pct": 10.0,
+    "sl_pct": 5.0,
+    "check_date": "2026-12-04",
+    "rel_vol": 1.52,
+    "pct_above_ema": 1.29
+  },
+  {
+    "ticker": "GAP",
+    "signal_date": "2026-11-20",
+    "entry_price": 21.135,
+    "source": "WSB",
+    "tp_pct": 20.0,
+    "sl_pct": 10.0,
+    "check_date": "2026-12-04"
   },
   {
     "ticker": "SLS",
@@ -2707,23 +2725,5 @@
     "tp_pct": 20.0,
     "sl_pct": 10.0,
     "check_date": "2026-05-22"
-  },
-  {
-    "ticker": "COIN",
-    "signal_date": "2026-12-03",
-    "entry_price": 108.1,
-    "source": "WSB",
-    "tp_pct": 20.0,
-    "sl_pct": 10.0,
-    "check_date": "2026-12-17"
-  },
-  {
-    "ticker": "QBTS",
-    "signal_date": "2026-12-04",
-    "entry_price": 10.64,
-    "source": "WSB",
-    "tp_pct": 20.0,
-    "sl_pct": 10.0,
-    "check_date": "2026-12-18"
   }
 ]
