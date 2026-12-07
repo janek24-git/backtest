@@ -1,25 +1,5 @@
 [
   {
-    "ticker": "VXX",
-    "signal_date": "2026-11-21",
-    "entry_price": 27.31,
-    "source": "EMA200",
-    "tp_pct": 10.0,
-    "sl_pct": 5.0,
-    "check_date": "2026-12-05",
-    "rel_vol": 2.83,
-    "pct_above_ema": 13.16
-  },
-  {
-    "ticker": "KYMR",
-    "signal_date": "2026-11-23",
-    "entry_price": 150.68,
-    "source": "WSB",
-    "tp_pct": 20.0,
-    "sl_pct": 10.0,
-    "check_date": "2026-12-07"
-  },
-  {
     "ticker": "AMZN",
     "signal_date": "2026-11-24",
     "entry_price": 255.39,
@@ -145,6 +125,35 @@
     "tp_pct": 20.0,
     "sl_pct": 10.0,
     "check_date": "2026-12-18"
+  },
+  {
+    "ticker": "WULF",
+    "signal_date": "2026-12-04",
+    "entry_price": 11.295,
+    "source": "WSB",
+    "tp_pct": 20.0,
+    "sl_pct": 10.0,
+    "check_date": "2026-12-18"
+  },
+  {
+    "ticker": "VXX",
+    "signal_date": "2026-11-21",
+    "entry_price": 27.31,
+    "source": "EMA200",
+    "tp_pct": 10.0,
+    "sl_pct": 5.0,
+    "check_date": "2026-12-05",
+    "rel_vol": 2.83,
+    "pct_above_ema": 13.16
+  },
+  {
+    "ticker": "KYMR",
+    "signal_date": "2026-11-23",
+    "entry_price": 150.68,
+    "source": "WSB",
+    "tp_pct": 20.0,
+    "sl_pct": 10.0,
+    "check_date": "2026-12-07"
   },
   {
     "ticker": "SQQQ",
@@ -2725,14 +2734,5 @@
     "tp_pct": 20.0,
     "sl_pct": 10.0,
     "check_date": "2026-05-22"
-  },
-  {
-    "ticker": "WULF",
-    "signal_date": "2026-12-04",
-    "entry_price": 11.295,
-    "source": "WSB",
-    "tp_pct": 20.0,
-    "sl_pct": 10.0,
-    "check_date": "2026-12-18"
   }
 ]
