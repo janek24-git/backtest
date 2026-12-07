@@ -2734,5 +2734,14 @@
     "tp_pct": 20.0,
     "sl_pct": 10.0,
     "check_date": "2026-05-22"
+  },
+  {
+    "ticker": "DDS",
+    "signal_date": "2026-12-07",
+    "entry_price": 504.49,
+    "source": "WSB",
+    "tp_pct": 20.0,
+    "sl_pct": 10.0,
+    "check_date": "2026-12-21"
   }
 ]
