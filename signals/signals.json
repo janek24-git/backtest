@@ -2763,5 +2763,16 @@
     "tp_pct": 20.0,
     "sl_pct": 10.0,
     "check_date": "2026-12-22"
+  },
+  {
+    "ticker": "MSFT",
+    "signal_date": "2026-12-09",
+    "entry_price": 476.88,
+    "source": "EMA200",
+    "tp_pct": 10.0,
+    "sl_pct": 5.0,
+    "check_date": "2026-12-23",
+    "rel_vol": 1.0,
+    "pct_above_ema": 0.98
   }
 ]
