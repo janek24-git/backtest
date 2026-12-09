@@ -1,14 +1,5 @@
 [
   {
-    "ticker": "ASTS",
-    "signal_date": "2026-11-25",
-    "entry_price": 26.0,
-    "source": "WSB",
-    "tp_pct": 20.0,
-    "sl_pct": 10.0,
-    "check_date": "2026-12-09"
-  },
-  {
     "ticker": "RKT",
     "signal_date": "2026-11-26",
     "entry_price": 15.3,
@@ -112,6 +103,35 @@
     "check_date": "2026-12-22",
     "rel_vol": 1.77,
     "pct_above_ema": 1.4
+  },
+  {
+    "ticker": "LYFT",
+    "signal_date": "2026-12-08",
+    "entry_price": 15.41,
+    "source": "WSB",
+    "tp_pct": 20.0,
+    "sl_pct": 10.0,
+    "check_date": "2026-12-22"
+  },
+  {
+    "ticker": "MSFT",
+    "signal_date": "2026-12-09",
+    "entry_price": 476.88,
+    "source": "EMA200",
+    "tp_pct": 10.0,
+    "sl_pct": 5.0,
+    "check_date": "2026-12-23",
+    "rel_vol": 1.0,
+    "pct_above_ema": 0.98
+  },
+  {
+    "ticker": "ASTS",
+    "signal_date": "2026-11-25",
+    "entry_price": 26.0,
+    "source": "WSB",
+    "tp_pct": 20.0,
+    "sl_pct": 10.0,
+    "check_date": "2026-12-09"
   },
   {
     "ticker": "AMZN",
@@ -2754,25 +2774,5 @@
     "tp_pct": 20.0,
     "sl_pct": 10.0,
     "check_date": "2026-05-22"
-  },
-  {
-    "ticker": "LYFT",
-    "signal_date": "2026-12-08",
-    "entry_price": 15.41,
-    "source": "WSB",
-    "tp_pct": 20.0,
-    "sl_pct": 10.0,
-    "check_date": "2026-12-22"
-  },
-  {
-    "ticker": "MSFT",
-    "signal_date": "2026-12-09",
-    "entry_price": 476.88,
-    "source": "EMA200",
-    "tp_pct": 10.0,
-    "sl_pct": 5.0,
-    "check_date": "2026-12-23",
-    "rel_vol": 1.0,
-    "pct_above_ema": 0.98
   }
 ]
