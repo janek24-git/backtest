@@ -2783,5 +2783,16 @@
     "tp_pct": 20.0,
     "sl_pct": 10.0,
     "check_date": "2026-12-23"
+  },
+  {
+    "ticker": "CHWY",
+    "signal_date": "2026-12-10",
+    "entry_price": 26.38,
+    "source": "EMA200",
+    "tp_pct": 10.0,
+    "sl_pct": 5.0,
+    "check_date": "2026-12-24",
+    "rel_vol": 6.76,
+    "pct_above_ema": 12.05
   }
 ]
