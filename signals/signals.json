@@ -1,14 +1,5 @@
 [
   {
-    "ticker": "RKT",
-    "signal_date": "2026-11-26",
-    "entry_price": 15.3,
-    "source": "WSB",
-    "tp_pct": 20.0,
-    "sl_pct": 10.0,
-    "check_date": "2026-12-10"
-  },
-  {
     "ticker": "XP",
     "signal_date": "2026-11-27",
     "entry_price": 16.99,
@@ -123,6 +114,35 @@
     "check_date": "2026-12-23",
     "rel_vol": 1.0,
     "pct_above_ema": 0.98
+  },
+  {
+    "ticker": "RIVN",
+    "signal_date": "2026-12-09",
+    "entry_price": 10.81,
+    "source": "WSB",
+    "tp_pct": 20.0,
+    "sl_pct": 10.0,
+    "check_date": "2026-12-23"
+  },
+  {
+    "ticker": "CHWY",
+    "signal_date": "2026-12-10",
+    "entry_price": 26.38,
+    "source": "EMA200",
+    "tp_pct": 10.0,
+    "sl_pct": 5.0,
+    "check_date": "2026-12-24",
+    "rel_vol": 6.76,
+    "pct_above_ema": 12.05
+  },
+  {
+    "ticker": "RKT",
+    "signal_date": "2026-11-26",
+    "entry_price": 15.3,
+    "source": "WSB",
+    "tp_pct": 20.0,
+    "sl_pct": 10.0,
+    "check_date": "2026-12-10"
   },
   {
     "ticker": "ASTS",
@@ -2774,25 +2794,5 @@
     "tp_pct": 20.0,
     "sl_pct": 10.0,
     "check_date": "2026-05-22"
-  },
-  {
-    "ticker": "RIVN",
-    "signal_date": "2026-12-09",
-    "entry_price": 10.81,
-    "source": "WSB",
-    "tp_pct": 20.0,
-    "sl_pct": 10.0,
-    "check_date": "2026-12-23"
-  },
-  {
-    "ticker": "CHWY",
-    "signal_date": "2026-12-10",
-    "entry_price": 26.38,
-    "source": "EMA200",
-    "tp_pct": 10.0,
-    "sl_pct": 5.0,
-    "check_date": "2026-12-24",
-    "rel_vol": 6.76,
-    "pct_above_ema": 12.05
   }
 ]
