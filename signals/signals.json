@@ -1,14 +1,5 @@
 [
   {
-    "ticker": "XP",
-    "signal_date": "2026-11-27",
-    "entry_price": 16.99,
-    "source": "WSB",
-    "tp_pct": 20.0,
-    "sl_pct": 10.0,
-    "check_date": "2026-12-11"
-  },
-  {
     "ticker": "AMZN",
     "signal_date": "2026-11-28",
     "entry_price": 254.12,
@@ -134,6 +125,35 @@
     "check_date": "2026-12-24",
     "rel_vol": 6.76,
     "pct_above_ema": 12.05
+  },
+  {
+    "ticker": "RH",
+    "signal_date": "2026-12-11",
+    "entry_price": 83.29,
+    "source": "WSB",
+    "tp_pct": 20.0,
+    "sl_pct": 10.0,
+    "check_date": "2026-12-25"
+  },
+  {
+    "ticker": "UNG",
+    "signal_date": "2026-12-11",
+    "entry_price": 11.31,
+    "source": "EMA200",
+    "tp_pct": 10.0,
+    "sl_pct": 5.0,
+    "check_date": "2026-12-25",
+    "rel_vol": 1.9,
+    "pct_above_ema": 3.19
+  },
+  {
+    "ticker": "XP",
+    "signal_date": "2026-11-27",
+    "entry_price": 16.99,
+    "source": "WSB",
+    "tp_pct": 20.0,
+    "sl_pct": 10.0,
+    "check_date": "2026-12-11"
   },
   {
     "ticker": "RKT",
@@ -2794,25 +2814,5 @@
     "tp_pct": 20.0,
     "sl_pct": 10.0,
     "check_date": "2026-05-22"
-  },
-  {
-    "ticker": "RH",
-    "signal_date": "2026-12-11",
-    "entry_price": 83.29,
-    "source": "WSB",
-    "tp_pct": 20.0,
-    "sl_pct": 10.0,
-    "check_date": "2026-12-25"
-  },
-  {
-    "ticker": "UNG",
-    "signal_date": "2026-12-11",
-    "entry_price": 11.31,
-    "source": "EMA200",
-    "tp_pct": 10.0,
-    "sl_pct": 5.0,
-    "check_date": "2026-12-25",
-    "rel_vol": 1.9,
-    "pct_above_ema": 3.19
   }
 ]
