@@ -2823,5 +2823,16 @@
     "tp_pct": 20.0,
     "sl_pct": 10.0,
     "check_date": "2026-12-26"
+  },
+  {
+    "ticker": "AVGO",
+    "signal_date": "2026-12-12",
+    "entry_price": 350.8,
+    "source": "EMA200",
+    "tp_pct": 10.0,
+    "sl_pct": 5.0,
+    "check_date": "2026-12-26",
+    "rel_vol": 1.89,
+    "pct_above_ema": 0.03
   }
 ]
