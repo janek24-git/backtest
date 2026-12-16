@@ -1,14 +1,5 @@
 [
   {
-    "ticker": "RKT",
-    "signal_date": "2026-12-02",
-    "entry_price": 15.07,
-    "source": "WSB",
-    "tp_pct": 20.0,
-    "sl_pct": 10.0,
-    "check_date": "2026-12-16"
-  },
-  {
     "ticker": "COIN",
     "signal_date": "2026-12-03",
     "entry_price": 108.1,
@@ -134,6 +125,24 @@
     "check_date": "2026-12-26",
     "rel_vol": 1.89,
     "pct_above_ema": 0.03
+  },
+  {
+    "ticker": "USAR",
+    "signal_date": "2026-12-15",
+    "entry_price": 5.41,
+    "source": "WSB",
+    "tp_pct": 20.0,
+    "sl_pct": 10.0,
+    "check_date": "2026-12-29"
+  },
+  {
+    "ticker": "RKT",
+    "signal_date": "2026-12-02",
+    "entry_price": 15.07,
+    "source": "WSB",
+    "tp_pct": 20.0,
+    "sl_pct": 10.0,
+    "check_date": "2026-12-16"
   },
   {
     "ticker": "AMZN",
@@ -2834,14 +2843,5 @@
     "tp_pct": 20.0,
     "sl_pct": 10.0,
     "check_date": "2026-05-22"
-  },
-  {
-    "ticker": "USAR",
-    "signal_date": "2026-12-15",
-    "entry_price": 5.41,
-    "source": "WSB",
-    "tp_pct": 20.0,
-    "sl_pct": 10.0,
-    "check_date": "2026-12-29"
   }
 ]
