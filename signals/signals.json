@@ -1,23 +1,5 @@
 [
   {
-    "ticker": "QBTS",
-    "signal_date": "2026-12-04",
-    "entry_price": 10.64,
-    "source": "WSB",
-    "tp_pct": 20.0,
-    "sl_pct": 10.0,
-    "check_date": "2026-12-18"
-  },
-  {
-    "ticker": "WULF",
-    "signal_date": "2026-12-04",
-    "entry_price": 11.295,
-    "source": "WSB",
-    "tp_pct": 20.0,
-    "sl_pct": 10.0,
-    "check_date": "2026-12-18"
-  },
-  {
     "ticker": "DDS",
     "signal_date": "2026-12-07",
     "entry_price": 504.49,
@@ -143,6 +125,33 @@
     "tp_pct": 20.0,
     "sl_pct": 10.0,
     "check_date": "2026-12-30"
+  },
+  {
+    "ticker": "IREN",
+    "signal_date": "2026-12-17",
+    "entry_price": 13.605,
+    "source": "WSB",
+    "tp_pct": 20.0,
+    "sl_pct": 10.0,
+    "check_date": "2026-12-31"
+  },
+  {
+    "ticker": "QBTS",
+    "signal_date": "2026-12-04",
+    "entry_price": 10.64,
+    "source": "WSB",
+    "tp_pct": 20.0,
+    "sl_pct": 10.0,
+    "check_date": "2026-12-18"
+  },
+  {
+    "ticker": "WULF",
+    "signal_date": "2026-12-04",
+    "entry_price": 11.295,
+    "source": "WSB",
+    "tp_pct": 20.0,
+    "sl_pct": 10.0,
+    "check_date": "2026-12-18"
   },
   {
     "ticker": "COIN",
@@ -2861,14 +2870,5 @@
     "tp_pct": 20.0,
     "sl_pct": 10.0,
     "check_date": "2026-05-22"
-  },
-  {
-    "ticker": "IREN",
-    "signal_date": "2026-12-17",
-    "entry_price": 13.605,
-    "source": "WSB",
-    "tp_pct": 20.0,
-    "sl_pct": 10.0,
-    "check_date": "2026-12-31"
   }
 ]
