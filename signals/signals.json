@@ -1,14 +1,5 @@
 [
   {
-    "ticker": "DDS",
-    "signal_date": "2026-12-07",
-    "entry_price": 504.49,
-    "source": "WSB",
-    "tp_pct": 20.0,
-    "sl_pct": 10.0,
-    "check_date": "2026-12-21"
-  },
-  {
     "ticker": "CMCSA",
     "signal_date": "2026-12-08",
     "entry_price": 25.16,
@@ -134,6 +125,24 @@
     "tp_pct": 20.0,
     "sl_pct": 10.0,
     "check_date": "2026-12-31"
+  },
+  {
+    "ticker": "DRI",
+    "signal_date": "2026-12-18",
+    "entry_price": 242.795,
+    "source": "WSB",
+    "tp_pct": 20.0,
+    "sl_pct": 10.0,
+    "check_date": "2027-01-01"
+  },
+  {
+    "ticker": "DDS",
+    "signal_date": "2026-12-07",
+    "entry_price": 504.49,
+    "source": "WSB",
+    "tp_pct": 20.0,
+    "sl_pct": 10.0,
+    "check_date": "2026-12-21"
   },
   {
     "ticker": "QBTS",
@@ -2870,14 +2879,5 @@
     "tp_pct": 20.0,
     "sl_pct": 10.0,
     "check_date": "2026-05-22"
-  },
-  {
-    "ticker": "DRI",
-    "signal_date": "2026-12-18",
-    "entry_price": 242.795,
-    "source": "WSB",
-    "tp_pct": 20.0,
-    "sl_pct": 10.0,
-    "check_date": "2027-01-01"
   }
 ]
