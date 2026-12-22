@@ -1,25 +1,5 @@
 [
   {
-    "ticker": "CMCSA",
-    "signal_date": "2026-12-08",
-    "entry_price": 25.16,
-    "source": "EMA200",
-    "tp_pct": 10.0,
-    "sl_pct": 5.0,
-    "check_date": "2026-12-22",
-    "rel_vol": 1.77,
-    "pct_above_ema": 1.4
-  },
-  {
-    "ticker": "LYFT",
-    "signal_date": "2026-12-08",
-    "entry_price": 15.41,
-    "source": "WSB",
-    "tp_pct": 20.0,
-    "sl_pct": 10.0,
-    "check_date": "2026-12-22"
-  },
-  {
     "ticker": "MSFT",
     "signal_date": "2026-12-09",
     "entry_price": 476.88,
@@ -134,6 +114,35 @@
     "tp_pct": 20.0,
     "sl_pct": 10.0,
     "check_date": "2027-01-01"
+  },
+  {
+    "ticker": "ONDS",
+    "signal_date": "2026-12-21",
+    "entry_price": 5.2277,
+    "source": "WSB",
+    "tp_pct": 20.0,
+    "sl_pct": 10.0,
+    "check_date": "2027-01-04"
+  },
+  {
+    "ticker": "CMCSA",
+    "signal_date": "2026-12-08",
+    "entry_price": 25.16,
+    "source": "EMA200",
+    "tp_pct": 10.0,
+    "sl_pct": 5.0,
+    "check_date": "2026-12-22",
+    "rel_vol": 1.77,
+    "pct_above_ema": 1.4
+  },
+  {
+    "ticker": "LYFT",
+    "signal_date": "2026-12-08",
+    "entry_price": 15.41,
+    "source": "WSB",
+    "tp_pct": 20.0,
+    "sl_pct": 10.0,
+    "check_date": "2026-12-22"
   },
   {
     "ticker": "DDS",
@@ -2879,14 +2888,5 @@
     "tp_pct": 20.0,
     "sl_pct": 10.0,
     "check_date": "2026-05-22"
-  },
-  {
-    "ticker": "ONDS",
-    "signal_date": "2026-12-21",
-    "entry_price": 5.2277,
-    "source": "WSB",
-    "tp_pct": 20.0,
-    "sl_pct": 10.0,
-    "check_date": "2027-01-04"
   }
 ]
