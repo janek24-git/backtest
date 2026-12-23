@@ -1,25 +1,5 @@
 [
   {
-    "ticker": "MSFT",
-    "signal_date": "2026-12-09",
-    "entry_price": 476.88,
-    "source": "EMA200",
-    "tp_pct": 10.0,
-    "sl_pct": 5.0,
-    "check_date": "2026-12-23",
-    "rel_vol": 1.0,
-    "pct_above_ema": 0.98
-  },
-  {
-    "ticker": "RIVN",
-    "signal_date": "2026-12-09",
-    "entry_price": 10.81,
-    "source": "WSB",
-    "tp_pct": 20.0,
-    "sl_pct": 10.0,
-    "check_date": "2026-12-23"
-  },
-  {
     "ticker": "CHWY",
     "signal_date": "2026-12-10",
     "entry_price": 26.38,
@@ -123,6 +103,35 @@
     "tp_pct": 20.0,
     "sl_pct": 10.0,
     "check_date": "2027-01-04"
+  },
+  {
+    "ticker": "MP",
+    "signal_date": "2026-12-22",
+    "entry_price": 40.2092,
+    "source": "WSB",
+    "tp_pct": 20.0,
+    "sl_pct": 10.0,
+    "check_date": "2027-01-05"
+  },
+  {
+    "ticker": "MSFT",
+    "signal_date": "2026-12-09",
+    "entry_price": 476.88,
+    "source": "EMA200",
+    "tp_pct": 10.0,
+    "sl_pct": 5.0,
+    "check_date": "2026-12-23",
+    "rel_vol": 1.0,
+    "pct_above_ema": 0.98
+  },
+  {
+    "ticker": "RIVN",
+    "signal_date": "2026-12-09",
+    "entry_price": 10.81,
+    "source": "WSB",
+    "tp_pct": 20.0,
+    "sl_pct": 10.0,
+    "check_date": "2026-12-23"
   },
   {
     "ticker": "CMCSA",
@@ -2888,14 +2897,5 @@
     "tp_pct": 20.0,
     "sl_pct": 10.0,
     "check_date": "2026-05-22"
-  },
-  {
-    "ticker": "MP",
-    "signal_date": "2026-12-22",
-    "entry_price": 40.2092,
-    "source": "WSB",
-    "tp_pct": 20.0,
-    "sl_pct": 10.0,
-    "check_date": "2027-01-05"
   }
 ]
