@@ -1,16 +1,5 @@
 [
   {
-    "ticker": "CHWY",
-    "signal_date": "2026-12-10",
-    "entry_price": 26.38,
-    "source": "EMA200",
-    "tp_pct": 10.0,
-    "sl_pct": 5.0,
-    "check_date": "2026-12-24",
-    "rel_vol": 6.76,
-    "pct_above_ema": 12.05
-  },
-  {
     "ticker": "RH",
     "signal_date": "2026-12-11",
     "entry_price": 83.29,
@@ -112,6 +101,37 @@
     "tp_pct": 20.0,
     "sl_pct": 10.0,
     "check_date": "2027-01-05"
+  },
+  {
+    "ticker": "USAR",
+    "signal_date": "2026-12-23",
+    "entry_price": 6.58,
+    "source": "WSB",
+    "tp_pct": 20.0,
+    "sl_pct": 10.0,
+    "check_date": "2027-01-06"
+  },
+  {
+    "ticker": "PDBC",
+    "signal_date": "2026-12-24",
+    "entry_price": 10.89,
+    "source": "EMA200",
+    "tp_pct": 10.0,
+    "sl_pct": 5.0,
+    "check_date": "2027-01-07",
+    "rel_vol": 2.52,
+    "pct_above_ema": 0.25
+  },
+  {
+    "ticker": "CHWY",
+    "signal_date": "2026-12-10",
+    "entry_price": 26.38,
+    "source": "EMA200",
+    "tp_pct": 10.0,
+    "sl_pct": 5.0,
+    "check_date": "2026-12-24",
+    "rel_vol": 6.76,
+    "pct_above_ema": 12.05
   },
   {
     "ticker": "MSFT",
@@ -2897,25 +2917,5 @@
     "tp_pct": 20.0,
     "sl_pct": 10.0,
     "check_date": "2026-05-22"
-  },
-  {
-    "ticker": "USAR",
-    "signal_date": "2026-12-23",
-    "entry_price": 6.58,
-    "source": "WSB",
-    "tp_pct": 20.0,
-    "sl_pct": 10.0,
-    "check_date": "2027-01-06"
-  },
-  {
-    "ticker": "PDBC",
-    "signal_date": "2026-12-24",
-    "entry_price": 10.89,
-    "source": "EMA200",
-    "tp_pct": 10.0,
-    "sl_pct": 5.0,
-    "check_date": "2027-01-07",
-    "rel_vol": 2.52,
-    "pct_above_ema": 0.25
   }
 ]
