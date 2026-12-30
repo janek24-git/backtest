@@ -1,23 +1,5 @@
 [
   {
-    "ticker": "BYND",
-    "signal_date": "2026-12-16",
-    "entry_price": 10.69,
-    "source": "WSB",
-    "tp_pct": 20.0,
-    "sl_pct": 10.0,
-    "check_date": "2026-12-30"
-  },
-  {
-    "ticker": "ALKS",
-    "signal_date": "2026-12-16",
-    "entry_price": 67.4519,
-    "source": "WSB",
-    "tp_pct": 20.0,
-    "sl_pct": 10.0,
-    "check_date": "2026-12-30"
-  },
-  {
     "ticker": "IREN",
     "signal_date": "2026-12-17",
     "entry_price": 13.605,
@@ -99,6 +81,33 @@
     "tp_pct": 20.0,
     "sl_pct": 10.0,
     "check_date": "2027-01-11"
+  },
+  {
+    "ticker": "QBTS",
+    "signal_date": "2026-12-29",
+    "entry_price": 9.02,
+    "source": "WSB",
+    "tp_pct": 20.0,
+    "sl_pct": 10.0,
+    "check_date": "2027-01-12"
+  },
+  {
+    "ticker": "BYND",
+    "signal_date": "2026-12-16",
+    "entry_price": 10.69,
+    "source": "WSB",
+    "tp_pct": 20.0,
+    "sl_pct": 10.0,
+    "check_date": "2026-12-30"
+  },
+  {
+    "ticker": "ALKS",
+    "signal_date": "2026-12-16",
+    "entry_price": 67.4519,
+    "source": "WSB",
+    "tp_pct": 20.0,
+    "sl_pct": 10.0,
+    "check_date": "2026-12-30"
   },
   {
     "ticker": "USAR",
@@ -2944,14 +2953,5 @@
     "tp_pct": 20.0,
     "sl_pct": 10.0,
     "check_date": "2026-05-22"
-  },
-  {
-    "ticker": "QBTS",
-    "signal_date": "2026-12-29",
-    "entry_price": 9.02,
-    "source": "WSB",
-    "tp_pct": 20.0,
-    "sl_pct": 10.0,
-    "check_date": "2027-01-12"
   }
 ]
