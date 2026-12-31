@@ -1,14 +1,5 @@
 [
   {
-    "ticker": "IREN",
-    "signal_date": "2026-12-17",
-    "entry_price": 13.605,
-    "source": "WSB",
-    "tp_pct": 20.0,
-    "sl_pct": 10.0,
-    "check_date": "2026-12-31"
-  },
-  {
     "ticker": "DRI",
     "signal_date": "2026-12-18",
     "entry_price": 242.795,
@@ -90,6 +81,24 @@
     "tp_pct": 20.0,
     "sl_pct": 10.0,
     "check_date": "2027-01-12"
+  },
+  {
+    "ticker": "AKAM",
+    "signal_date": "2026-12-30",
+    "entry_price": 129.25,
+    "source": "WSB",
+    "tp_pct": 20.0,
+    "sl_pct": 10.0,
+    "check_date": "2027-01-13"
+  },
+  {
+    "ticker": "IREN",
+    "signal_date": "2026-12-17",
+    "entry_price": 13.605,
+    "source": "WSB",
+    "tp_pct": 20.0,
+    "sl_pct": 10.0,
+    "check_date": "2026-12-31"
   },
   {
     "ticker": "BYND",
@@ -2953,14 +2962,5 @@
     "tp_pct": 20.0,
     "sl_pct": 10.0,
     "check_date": "2026-05-22"
-  },
-  {
-    "ticker": "AKAM",
-    "signal_date": "2026-12-30",
-    "entry_price": 129.25,
-    "source": "WSB",
-    "tp_pct": 20.0,
-    "sl_pct": 10.0,
-    "check_date": "2027-01-13"
   }
 ]
